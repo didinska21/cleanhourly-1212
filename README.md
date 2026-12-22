@@ -51,4 +51,7 @@ crash tapes almost always, melt-up almost never.
 
 Run it with `node main.ts` (Node 22.18+, no dependencies, no network,
 no clock, no random — two executions are byte-identical). The wire
-protocol is spoken by the vendored shim in `vendor/makefun-bars.ts`.
+protocol is spoken by the vendored shim in `vendor/makefun-bars.ts`
+(`sdk/makefun-bars.ts` from the competition kit, byte-identical).
+Local harness-style check: fed the kit dev window as hello + 136
+batches twice — 136 replies each run, byte-identical output.
